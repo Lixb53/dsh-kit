@@ -13,6 +13,8 @@
 
 ### Changed
 
+* **skills:** 四个角色技能默认改为「轻量校验」——只做最小编译/类型或格式语法校验；独立评审 critic 与深度审查、性能测量、E2E 实测、全量扫描一律改为仅在用户明确要求时执行（删除 T2/T3 自动触发）。
+* **presets:** `backend-dev` persona 的门禁同步拆为「C0 轻量校验（默认必跑）+ C0+ 深度检查（按需）」，C1 critic 只保留「用户明确要求」一种触发。
 * **presets!:** `ui-design` 改为薄预设，**彻底删除 persona prefix**（主预设与 critic 预设都不再有常驻提示词，内联 rubric 一并移除）：角色工作流与评审标准全部由挂载的技能提供。`presets/ui-design.yaml` 只保留 id/name/description/skills/external_skills/tools/mcp/critic/deliverables/handoff。
 * **scripts:** `persona` 改为可选——`render-presets.mjs` 仅在预设写了 `persona` 时渲染 persona 插件；`renderCritic()` 不再生成硬编码评审者 persona；`validate-skills.mjs` / `check-render.mjs` 同步放宽（存在时必须非空）。
 * **docs:** `AGENTS.md` / `docs/presets.md` / `CONTRIBUTING.md` / `README.md` 把「薄预设」定为默认形态，并更新字段表、示例与校验说明。
