@@ -13,3 +13,6 @@ external-skills.local.yaml
 # 生成物：按本机路径推导的 bundle / 外部技能下载 / patch 不入库（换机器重新生成）
 .generated/
 cordis.patch.yml
+# 本地工具生成物：codegraph 索引与 pnpm 锁文件（CI 使用 npm，不需要 pnpm-lock）
+.codegraph/
+pnpm-lock.yaml
