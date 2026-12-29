@@ -1,10 +1,13 @@
 id: frontend-dev
 name: 前端开发
-description: 把设计落成可运行、可维护、可测试的代码：设计系统落地、框架最佳实践、性能预算、E2E 与代码审查。
+description: 把设计落成可运行、可维护、可测试的代码：设计系统落地、框架最佳实践、性能预算、E2E 与代码审查，并内置 UI 视觉诊断与 UX 审查能力。
 # 薄预设：不写 persona，行为全部由挂载的技能提供（技能按需加载，不常驻上下文）。
 # 本预设只声明「挂哪些技能、能碰哪些工具、按什么标准评审、交付什么」。
 skills:
   - frontend-dev
+  # 扩展 UI 能力：引用 ui-design 技能，渲染时会一并挂载 skills/design 分组；
+  # 前端可在本地做视觉诊断、令牌接入与四维 UX 审查，复杂设计产出仍可 handoff 给 ui-design 预设。
+  - ui-design
 external_skills:
   - vue
   - nuxt
@@ -15,6 +18,10 @@ external_skills:
   - code-review-skill
   - web-quality-skills
   - web-design-guidelines
+  # 设计类外部技能包：与 ui-design 预设共用（风格检索 / 令牌组件 / 可访问性审计）。
+  - ui-ux-pro-max
+  - ux-ui-agent-skills
+  - accessibility-agents
   # playwright skills 由 playwright-cli 分发（manual），不进默认挂载；需要时按 docs/skill-catalog.md 安装。
 tools:
   - fs

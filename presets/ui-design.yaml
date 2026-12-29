@@ -14,8 +14,7 @@ tools:
   - fs
   - pwsh
   - present
-mcp:
-  - playwright
+# playwright（浏览器级 UX 验证）请在 profile 层配置 MCP：渲染器不输出预设级 MCP，故不在此声明。
 critic:
   enabled: true
   mode: read-only

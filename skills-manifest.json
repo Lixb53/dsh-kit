@@ -48,7 +48,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "v2.15.0",
       "license": "MIT",
-      "presets": ["ui-design"],
+      "presets": ["ui-design", "frontend-dev"],
       "entries": [
         { "src": ".claude/skills/ui-ux-pro-max", "name": "ui-ux-pro-max" },
         { "src": ".claude/skills/design-system", "name": "design-system" }
@@ -61,7 +61,7 @@
       "repo": "plugin87/ux-ui-agent-skills",
       "ref": "v3.1.1",
       "license": "MIT",
-      "presets": ["ui-design"],
+      "presets": ["ui-design", "frontend-dev"],
       "entries": [
         { "src": ".claude/skills/design-tokens", "name": "design-tokens" },
         { "src": ".claude/skills/design-component", "name": "design-component" },
@@ -78,7 +78,7 @@
       "repo": "Community-Access/accessibility-agents",
       "ref": "v7.1.0",
       "license": "MIT",
-      "presets": ["ui-design"],
+      "presets": ["ui-design", "frontend-dev"],
       "entries": [
         { "src": "skills/a11y-core", "name": "a11y-core" },
         { "src": "skills/accessibility-lead", "name": "accessibility-lead" },
