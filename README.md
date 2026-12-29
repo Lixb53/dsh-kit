@@ -40,7 +40,7 @@ docs/                            # 协作模型、字段说明、选型、排版
 | 分组 | 技能 | 主要使用方 |
 |---|---|---|
 | `product` | `product-design` | `product-design` 预设 |
-| `design` | `ui-design` | `ui-design` 预设 |
+| `design` | `ui-design` | `ui-design`、`frontend-dev` 预设 |
 | `frontend` | `frontend-dev` | `frontend-dev` 预设 |
 | `backend` | `backend-dev` | `backend-dev` 预设 |
 
@@ -52,7 +52,7 @@ docs/                            # 协作模型、字段说明、选型、排版
 |---|---|---|
 | `product-design` | 上游定义与对齐：把模糊需求变成可评审的规则、流程与原型 | PRD、泳道流程图、带规则标注的原型、变更影响分析 |
 | `ui-design` | 视觉与体验定义：方向卡、设计令牌、组件规范、可访问性 | 方向卡、DTCG 令牌、组件规格、响应式方案、UX 审查报告 |
-| `frontend-dev` | 把设计落地为可运行、可维护、可测试的前端代码 | 组件与页面、性能预算报告、E2E 用例、代码审查结论 |
+| `frontend-dev` | 把设计落地为可运行、可维护、可测试的前端代码（内置 UI 诊断与 UX 审查） | 组件与页面、性能预算报告、E2E 用例、代码审查结论 |
 | `backend-dev` | 约束下的有依据方案：架构、数据、接口、可靠性 | ADR、数据模型、API 契约、容量与失败模式分析、迁移方案 |
 
 这四个预设构成「产品 → UI → 前端/后端」的单向交接链，详见 [`docs/architecture.md`](docs/architecture.md)。它是**一个**可用的协作模型，不是仓库的边界；新增预设不必与这四个同构。

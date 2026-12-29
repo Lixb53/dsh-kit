@@ -22,6 +22,10 @@
 * **presets:** `product-design` / `frontend-dev` 与薄预设对齐：删除 persona（96 / 105 行常驻提示词）与内联 `critic.rubric`；移除无效的 `mcp` 字段（渲染器不输出预设级 MCP，文档改注在 profile 层配置）；frontend-dev 补 `tool-todo`。
 * **skills:** 两个角色技能补回确定性门禁（C0）与按需 critic 契约（T1/T2/T3、五样自包含输入、报告落 `requirements/<feature>/review/critique.md` 与 `app/review/code-review.md`、未触发声明）；删除无落点的引用（`dsh-preview` / `dsh-frontend-replay` / `dsh-qa-skills` / `logicprobe` / `qa 回归` / 自写 checklist 等）。
 * **skills:** `spec-kit`（CLI）与 `playwright-cli skills` 从预设 `external_skills` 与 `skills-manifest.json` 的 `presets` 中移除，改标「manual 可选、不进默认预设」；交付物路径统一（product → `review/critique.md`，frontend → `app/review/code-review.md`）。
+* **presets:** `frontend-dev` 扩展 UI 能力：`skills:` 增挂 `ui-design`（渲染时一并挂载 `skills/design`），`external_skills` 增补 `ui-ux-pro-max` / `ux-ui-agent-skills` / `accessibility-agents`，可在本地做视觉诊断与四维 UX 审查；`skills-manifest.json` 同步三包 `presets` 增加 `frontend-dev`。
+* **skills:** `product-design` 新增「原型视觉底线」：沿用既有设计系统、禁止 AI 默认审美硬信号、需要方向时 handoff `ui-design`；不引入设计系统能力。
+* **presets!:** `backend-dev` 薄化：删除常驻 `persona` 与无效 `mcp` / 内联 `rubric`，范围分级 S/M/L、数据库安全基线、按需 critic 契约、代码图谱审计迁入 `backend-dev` 技能；`tools` 增挂 `codegraph`。
+* **presets:** `ui-design` 保留独立预设，清理无效 `mcp: [playwright]`（改注：playwright 请在 profile 层配置）。
 
 ## [1.2.0](https://github.com/Lixb53/dsh-kit/compare/v1.1.0...v1.2.0) (2026-11-19)
 
